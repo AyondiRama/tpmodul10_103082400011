@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "tpmodul10_103082400011": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
